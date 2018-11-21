@@ -1,0 +1,17 @@
+Below is a screenshot of the current configuration options.
+
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/ConfigurationScreen.png)
+
+### Details
+
+* Unique ID - Normally left unchanged. Where more than one instance of the module is on the same page this field must be unique on the page ensuring the modules do not conflict with each other. 
+
+* Groups to Display - Permits the administrator to limit which groups the user can select to download walks for. If only one is selected then the user is not provided with a choice. 
+
+* Submit Button Text - This is the text to be displayed on the button to initiate the download. 
+
+* Leading Information - Use this to provide information at the top of the module. If nothing is required, enter a space. 
+
+* Trailing Information - Use this to provide information at the bottom of the module. If nothing is required, enter a space.
+
+* Module Class Suffix - This is used to define a class suffix for styling the module. By default it supports Ramblers styling such as ramod_outlinexxxx. 
