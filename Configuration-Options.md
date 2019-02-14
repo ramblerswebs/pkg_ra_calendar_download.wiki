@@ -1,4 +1,5 @@
-Below is a screenshot of the current configuration options.
+Below is a screenshot of the module configuration options.
+Please note this for site administrators only.
 
 ![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/ConfigurationScreen.png)
 
