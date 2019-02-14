@@ -23,3 +23,5 @@ The user has the ability to filter the walks selected by clicking on the 'More O
 As can be seen a date range can be provided. On placing the cursor within the date field the user will be provided with a calendar from which a date can more easily be selected. In the event that a date is typed it must be provided in the format dd/mm/yyyy. 
 
 Below this a selection of days and grades can be made and finally a range of walking distance permitting the user to ensure walks are not too long or short. 
+
+Once the desired options are selected, clicking the button to download the walks will commence the process.
