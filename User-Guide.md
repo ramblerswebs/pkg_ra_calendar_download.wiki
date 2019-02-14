@@ -14,7 +14,7 @@ By default options selected will choose the widest selection of walks; consequen
 
 On selecting the 'Click Here' button then a file is created and downloaded to the client.
 
-Most machines will provide the option to import the Calendar entries into the local calendar. It should be noted that due to the combinations of operating systems and calendar programs not all combinations have been tested.
+Most machines will provide the option to import the Calendar entries into the local calendar. It should be noted that due to the combinations of operating systems and calendar programs not all combinations have been tested. A known issue exists where this does not work when using Google Chrome on iOS (iPad, iPhone). Please use Safari instead.
 
 The user has the ability to filter the walks selected by clicking on the 'More Options' link. In selecting this the following is displayed. 
 
