@@ -26,3 +26,14 @@ By default when installing the package all group definitions are downloaded from
 
 By selecting ‘Components’ from the menu the option of ‘Ramblers Calendar Download’ will be listed. On selection a view of the currently saved groups will be listed. A screenshot is shown below. 
 
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/GroupList.jpg)
+
+Options available for the GroupList are
+1. Refresh - Redownload the list of all groups from central office. 
+2. Delete - Delete the selected groups from the list
+3. Edit - Edit a selected group. Please note the Group code must be accurate as otherwise the associated module will not function correctly. 
+4. New - Add a new Group into the list. Please note the GroupCode must exist in the json feed for walks to be identified. 
+
+As a result of the above options it is possible to reset the list of groups available within the configuration of the module. However, prior to making any change please note the following. 
+
+* When a module has already been configured with the correct groups a copy of the information is stored. As such to make any changes made within the list of Groups valid for a pre-existing module; then these must be re-selected within the module configuration page; including when the name of a group changes. 
