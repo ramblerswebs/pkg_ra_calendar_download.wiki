@@ -1,3 +1,4 @@
+## Module Configuration
 Below is a screenshot of the module configuration options.
 Please note this for site administrators only.
 
