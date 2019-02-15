@@ -30,5 +30,5 @@ Please note what happens next to import the entries into the local calendar is d
 
 On completion the following box will be displayed
 
-![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/TryAgain.png)
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/TryAgain.jpg)
 
