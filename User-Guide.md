@@ -25,3 +25,10 @@ As can be seen a date range can be provided. On placing the cursor within the da
 Below this a selection of days and grades can be made and finally a range of walking distance permitting the user to ensure walks are not too long or short. 
 
 Once the desired options are selected, clicking the button to download the walks will commence the process.
+
+Please note what happens next to import the entries into the local calendar is dependent upon the computer, browser and operating system used.
+
+On completion the following box will be displayed
+
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/TryAgain.png)
+
