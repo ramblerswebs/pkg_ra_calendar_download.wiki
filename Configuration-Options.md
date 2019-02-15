@@ -16,3 +16,12 @@ Please note this for site administrators only.
 * Trailing Information - Use this to provide information at the bottom of the module. If nothing is required, enter a space.
 
 * Module Class Suffix - This is used to define a class suffix for styling the module. By default it supports Ramblers styling such as ramod_outlinexxxx. 
+
+## Ramblers Groups
+By default when installing the package all group definitions are downloaded from central office. As such no further configuration is required. However, in the following instances some manual configuration may be necessary
+* Download of groups failed (due to timeout or other issue)
+* Name of the group may be inaccurate (or there is a desire to change)
+* New group needs to be added.
+
+By selecting ‘Components’ from the menu the option of ‘Ramblers Calendar Download’ will be listed. On selection a view of the currently saved groups will be listed. A screenshot is shown below. 
+
